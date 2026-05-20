@@ -1,21 +1,35 @@
-# 🚀 TaskFlow Pro – Full-Stack Task Management
+# TaskFlow Pro
 
-A high-performance, cinematic Todo application developed to demonstrate **CRUD operations** and **Data Persistence** in a professional Flask environment.
+TaskFlow Pro is a Flask-based task management application that demonstrates a clean CRUD workflow with persistent storage, server-rendered templates, and responsive UI styling.
 
-## 👨‍💻 Developer Profile
-- **Developer:** Mudassir Ahmed
-- **Role:** Full-Stack Web Developer
-- **Location:** Karachi, Pakistan
-- **Focus:** Backend Engineering (Python/Flask) & UI/UX Aesthetics
+## Highlights
 
-## 🛠️ Technical Implementation
-- **Backend:** Python, Flask (RESTful Routing)
-- **Database:** SQLite with SQLAlchemy ORM for relational data management.
-- **Frontend:** Jinja2 Templating, HTML5, and custom CSS3 (Glassmorphism UI).
-- **Architecture:** Implemented Template Inheritance for a scalable codebase.
+- Create, update, complete, and delete tasks.
+- Persist task state with SQLite and SQLAlchemy.
+- Use Flask routes and Jinja templates for a simple full-stack architecture.
+- Keep the interface responsive for desktop and mobile screens.
 
-## 📌 Features
-- **Full CRUD:** Create, Read, Update, and Delete tasks.
-- **Toggle Logic:** Real-time status updates (Done/Undo) using database commits.
-- **Responsive Design:** Optimized for both desktop and mobile viewing.
+## Tech Stack
 
+- Python
+- Flask
+- SQLAlchemy
+- SQLite
+- HTML, CSS, Jinja2
+
+## Run Locally
+
+```bash
+git clone https://github.com/mudassirabbasi1/TaskFlow-Pro.git
+cd TaskFlow-Pro
+python -m venv .venv
+.venv\Scripts\activate
+pip install flask flask-sqlalchemy
+python app.py
+```
+
+Open `http://127.0.0.1:5000` in your browser.
+
+## Project Focus
+
+This project is intentionally compact. It is useful as a reference for Flask routing, ORM-backed CRUD behavior, template rendering, and basic product-style UI polish.
